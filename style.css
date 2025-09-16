@@ -1,0 +1,94 @@
+img{
+    width: 250px;
+    height: 250px;
+    border-radius:250px;
+
+}
+
+.kaymore{
+    border: 10px;
+    border-radius: 100px;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+body{
+color: rgb(47, 33, 157);
+    width: 900px;
+    height: 1100px;
+    border: 5px solid;
+    margin: auto;
+    padding: 0cap;
+}
+
+.button{
+
+    margin-top: auto;
+    margin-left: auto;
+}
+
+h1{
+  text-align: center;
+}
+
+h3{
+ text-align: center;
+}
+
+h3{
+  text-align: center;
+}
+
+h4{
+ text-align: center;
+
+}
+
+.contacts{
+margin-bottom: auto;
+margin-left: auto;
+}
+
+.buttons {
+border: none;
+outline: none;
+box-sizing: none;
+width: 420px;
+height: 30px;
+}
+
+#aside1{
+  float: left;
+  height: 170px;
+}
+
+#aside2{
+  float:right ;
+  height: 170px; ;
+}
+
+#aside3{
+  float: left;
+  height: 170px;
+}
+
+#aside4{
+  float: right;
+  height: 170px;
+}
+
+#aside5{
+  float: left;
+  height: 170px;
+}
+
+#aside6{
+  float: right;
+  height: 170px;
+}
+
+.dark{
+  background-color: rgb(207, 22, 192);
+  color: black;
+}
